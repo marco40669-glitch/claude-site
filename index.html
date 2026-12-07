@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Zelar Contabilidade | Contabilidade para Médicos</title>
-<meta name="claude:search" content="Site institucional de um escritório de contabilidade especializado em médicos, em verde e branco. Apresenta serviços, perfis de clientes, perguntas frequentes com base legal e um simulador de Fator R do Simples Nacional. Landing page de contabilidade médica.">
-<meta name="description" content="Contabilidade especializada para médicos: abertura de PJ médica, planejamento tributário, Carnê-Leão, IRPF e gestão de clínicas.">
+<title>Zelar Contabilidade | Contabilidade para Médicos e Prestadores de Serviços</title>
+<meta name="claude:search" content="Site institucional de um escritório de contabilidade especializado em médicos que também atende outros prestadores de serviços, em verde e branco. Apresenta serviços, perfis de clientes, perguntas frequentes com base legal e um simulador de Fator R do Simples Nacional. Landing page de contabilidade médica.">
+<meta name="description" content="Contabilidade especializada para médicos e prestadores de serviços: abertura de empresa, planejamento tributário, Carnê-Leão, IRPF e gestão de clínicas.">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,6 +32,9 @@ section{padding:96px 0}
 .section-head{max-width:680px;margin-bottom:3rem}
 .section-head h2{font-size:clamp(1.9rem,3.5vw,2.6rem);margin-bottom:1rem}
 .section-head p{color:var(--muted);font-size:1.08rem}
+.others-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:.7rem}
+.chip{padding:.65rem 1.1rem;border-radius:999px;background:var(--mint);color:var(--navy);font-weight:600;font-size:.95rem;border:1px solid #cfeadb}
 
 /* Header */
 header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
@@ -150,7 +153,8 @@ footer a:hover{color:#fff}
 .reveal.in{opacity:1;transform:none}
 
 @media (max-width:960px){
-  .hero-grid,.why-grid,.sim-box{grid-template-columns:1fr}
+  .hero-grid,.why-grid,.sim-box,.others-grid{grid-template-columns:1fr}
+  .others-grid{gap:2rem}
   .profiles,.service-grid{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
   .foot-grid{grid-template-columns:1fr}
@@ -176,7 +180,8 @@ footer a:hover{color:#fff}
       Zelar Contabilidade
     </a>
     <ul id="menu">
-      <li><a href="#perfis">Para quem</a></li>
+      <li><a href="#perfis">Médicos</a></li>
+      <li><a href="#outras-areas">Outras áreas</a></li>
       <li><a href="#servicos">Serviços</a></li>
       <li><a href="#simulador">Simulador</a></li>
       <li><a href="#faq">Dúvidas</a></li>
@@ -189,9 +194,9 @@ footer a:hover{color:#fff}
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <span class="eyebrow">Contabilidade especializada em medicina</span>
+      <span class="eyebrow">Especialistas em médicos · Atendemos todos os prestadores de serviços</span>
       <h1>Você cuida dos pacientes.<br>Nós cuidamos da <em>sua contabilidade.</em></h1>
-      <p class="lead">Contabilidade para médicos, plantonistas e clínicas: abertura de PJ, planejamento tributário dentro da lei e rotina fiscal organizada, para você ter previsibilidade e mais tempo para a medicina.</p>
+      <p class="lead">Contabilidade especializada para médicos, plantonistas e clínicas, e com o mesmo cuidado para outros prestadores de serviços: abertura de empresa, planejamento tributário dentro da lei e rotina fiscal organizada, para você ter previsibilidade e mais tempo para o seu trabalho.</p>
       <div class="hero-ctas">
         <a href="#contato" class="btn btn-primary">Agendar conversa gratuita →</a>
         <a href="#simulador" class="btn btn-ghost">Simular Fator R</a>
@@ -199,7 +204,7 @@ footer a:hover{color:#fff}
       <div class="hero-badges">
         <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Atendimento 100% digital</span>
         <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Registro no CRC</span>
-        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Foco exclusivo na área da saúde</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Especialistas na área da saúde</span>
       </div>
     </div>
     <div class="hero-card reveal">
@@ -242,6 +247,18 @@ footer a:hover{color:#fff}
   </div>
 </section>
 
+<section id="outras-areas" class="others">
+  <div class="container others-grid">
+    <div class="section-head reveal" style="margin-bottom:0">
+      <span class="eyebrow">Outras áreas</span>
+      <h2>Não é médico? Também atendemos você.</h2>
+      <p>A medicina é a nossa especialidade, mas o mesmo cuidado técnico vale para outros prestadores de serviços e profissionais liberais. Fazemos abertura de empresa, escolha do regime, rotina fiscal, folha e Imposto de Renda para diversas atividades.</p>
+      <a href="#contato" class="btn btn-primary" style="margin-top:1.6rem">Fale sobre a sua área →</a>
+    </div>
+    <div class="chips reveal"><span class="chip">Dentistas</span><span class="chip">Psicólogos</span><span class="chip">Fisioterapeutas</span><span class="chip">Nutricionistas</span><span class="chip">Veterinários</span><span class="chip">Advogados</span><span class="chip">Engenheiros e arquitetos</span><span class="chip">Tecnologia e desenvolvimento</span><span class="chip">Consultores</span><span class="chip">Agências e marketing</span><span class="chip">Representantes comerciais</span><span class="chip">Profissionais liberais em geral</span></div>
+  </div>
+</section>
+
 <section class="services" id="servicos">
   <div class="container">
     <div class="section-head reveal">
@@ -268,7 +285,7 @@ footer a:hover{color:#fff}
     <div class="section-head reveal">
       <span class="eyebrow">Ferramenta gratuita</span>
       <h2>Simulador de Fator R</h2>
-      <p>No Simples Nacional, a atividade médica é tributada pelo Anexo V. Se a folha de salários (incluindo pró-labore) dos últimos 12 meses for igual ou superior a 28% da receita bruta do mesmo período, a tributação passa a ser pelo Anexo III, em regra com alíquotas menores.</p>
+      <p>No Simples Nacional, a atividade médica e diversas outras atividades de serviço (como odontologia, psicologia, medicina veterinária, engenharia, arquitetura, auditoria e consultoria) são tributadas pelo Anexo V. Se a folha de salários (incluindo pró-labore) dos últimos 12 meses for igual ou superior a 28% da receita bruta do mesmo período, a tributação passa a ser pelo Anexo III, em regra com alíquotas menores.</p>
     </div>
     <div class="sim-box reveal">
       <div>
@@ -359,6 +376,10 @@ footer a:hover{color:#fff}
         <span class="base">Base: EC 132/2023; LC 214/2025</span>
       </details>
       <details class="reveal">
+        <summary>Vocês atendem quem não é da área da saúde?</summary>
+        <p>Sim. Nossa especialidade é a medicina, mas atendemos prestadores de serviços e profissionais liberais de diversas áreas, como advogados, engenheiros, arquitetos, profissionais de tecnologia e consultores. O regime tributário e as obrigações variam conforme a atividade, e fazemos essa análise no primeiro contato.</p>
+      </details>
+      <details class="reveal">
         <summary>Já tenho contador. Como funciona a troca?</summary>
         <p>Nós cuidamos da transição: solicitamos a documentação ao escritório anterior, conferimos as obrigações em aberto e assumimos a rotina sem interromper suas atividades.</p>
       </details>
@@ -370,7 +391,7 @@ footer a:hover{color:#fff}
   <div class="container">
     <h2>Vamos conversar sobre a sua contabilidade?</h2>
     <p>Agende uma conversa gratuita e sem compromisso com um especialista.</p>
-    <a class="btn" href="https://wa.me/5531997424802?text=Ol%C3%A1!%20Sou%20m%C3%A9dico(a)%20e%20gostaria%20de%20falar%20sobre%20contabilidade." target="_blank" rel="noopener">Falar pelo WhatsApp →</a>
+    <a class="btn" href="https://wa.me/5531997424802?text=Ol%C3%A1!%20Gostaria%20de%20falar%20sobre%20contabilidade%20para%20minha%20atividade." target="_blank" rel="noopener">Falar pelo WhatsApp →</a>
   </div>
 </section>
 
@@ -382,7 +403,7 @@ footer a:hover{color:#fff}
           <img class="logo-mark" src="logo.png" alt="Logo Zelar Contabilidade">
           Zelar Contabilidade
         </a>
-        <p>Contabilidade especializada para médicos, plantonistas e clínicas.</p>
+        <p>Contabilidade especializada para médicos, plantonistas e clínicas, e para prestadores de serviços em geral.</p>
       </div>
       <div>
         <h4>Contato</h4>
