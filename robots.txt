@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marco40669-glitch.github.io/claude-site/sitemap.xml
