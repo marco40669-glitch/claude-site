@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>[Nome do Escritório] | Contabilidade para Médicos</title>
+<title>Zelar Contabilidade | Contabilidade para Médicos</title>
 <meta name="description" content="Contabilidade especializada para médicos: abertura de PJ médica, planejamento tributário, Carnê-Leão, IRPF e gestão de clínicas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#0b1f33; --navy-2:#12304d; --teal:#0f9d8f; --teal-2:#13b8a6; --mint:#e6f7f4;
-  --ink:#1c2b3a; --muted:#5b6b7c; --line:#e3e9ef; --bg:#f7fafc; --white:#fff; --gold:#d9a441;
-  --r:18px; --shadow:0 10px 30px rgba(11,31,51,.08);
+  --navy:#0c3b2a; --navy-2:#11533b; --teal:#14945a; --teal-2:#1fb56e; --mint:#e9f7ef;
+  --ink:#17302a; --muted:#56695f; --line:#e1ece6; --bg:#f5faf7; --white:#fff; --gold:#d9a441;
+  --r:18px; --shadow:0 10px 30px rgba(12,59,42,.08);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -22,9 +22,9 @@ a{color:inherit;text-decoration:none}
 .container{width:min(1160px,92%);margin:0 auto}
 .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.5rem;border-radius:999px;font-weight:600;transition:.2s;border:2px solid transparent;cursor:pointer;font-size:1rem}
 .btn-primary{background:var(--teal);color:#fff}
-.btn-primary:hover{background:var(--teal-2);transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,157,143,.35)}
-.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
-.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-primary:hover{background:var(--teal-2);transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,148,90,.35)}
+.btn-ghost{border-color:var(--teal);color:var(--teal)}
+.btn-ghost:hover{background:var(--mint)}
 .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:.8rem}
 section{padding:96px 0}
 .section-head{max-width:680px;margin-bottom:3rem}
@@ -33,31 +33,31 @@ section{padding:96px 0}
 
 /* Header */
 header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
-header.scrolled{background:rgba(11,31,51,.92);backdrop-filter:blur(10px);box-shadow:0 4px 20px rgba(0,0,0,.15)}
+header.scrolled{background:rgba(255,255,255,.95);backdrop-filter:blur(10px);box-shadow:0 4px 20px rgba(12,59,42,.08)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
-.logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-family:Fraunces,serif;font-size:1.3rem;font-weight:700}
+.logo{display:flex;align-items:center;gap:.6rem;color:var(--navy);font-family:Fraunces,serif;font-size:1.3rem;font-weight:700}
 .logo-mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--teal),var(--teal-2));display:grid;place-items:center}
 .nav ul{display:flex;gap:2rem;list-style:none}
-.nav ul a{color:rgba(255,255,255,.85);font-weight:500;font-size:.95rem}
-.nav ul a:hover{color:#fff}
+.nav ul a{color:var(--muted);font-weight:500;font-size:.95rem}
+.nav ul a:hover{color:var(--teal)}
 .nav .btn{padding:.6rem 1.2rem;font-size:.9rem}
-.menu-toggle{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+.menu-toggle{display:none;background:none;border:0;color:var(--navy);font-size:1.6rem;cursor:pointer}
 
 /* Hero */
-.hero{background:radial-gradient(1200px 600px at 80% -10%,#1a4a6e 0%,transparent 60%),linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding:170px 0 110px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;right:-120px;bottom:-120px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(19,184,166,.08)}
+.hero{background:radial-gradient(900px 500px at 85% 0%,#d4f0e0 0%,transparent 60%),linear-gradient(180deg,#fff 0%,var(--mint) 100%);color:var(--ink);padding:170px 0 110px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;bottom:-120px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(31,181,110,.10)}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:4rem;align-items:center;position:relative;z-index:1}
-.hero h1{color:#fff;font-size:clamp(2.3rem,5vw,3.7rem);margin-bottom:1.4rem}
-.hero h1 em{font-style:normal;color:var(--teal-2)}
-.hero p.lead{font-size:1.15rem;color:rgba(255,255,255,.8);max-width:560px;margin-bottom:2.2rem}
+.hero h1{color:var(--navy);font-size:clamp(2.3rem,5vw,3.7rem);margin-bottom:1.4rem}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:560px;margin-bottom:2.2rem}
 .hero-ctas{display:flex;gap:1rem;flex-wrap:wrap}
-.hero-badges{display:flex;gap:1.6rem;margin-top:2.6rem;flex-wrap:wrap;color:rgba(255,255,255,.75);font-size:.92rem}
+.hero-badges{display:flex;gap:1.6rem;margin-top:2.6rem;flex-wrap:wrap;color:var(--muted);font-size:.92rem}
 .hero-badges span{display:flex;align-items:center;gap:.45rem}
-.hero-badges svg{color:var(--teal-2)}
-.hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:2rem;backdrop-filter:blur(6px)}
-.hero-card h3{color:#fff;font-size:1.25rem;margin-bottom:1.2rem}
+.hero-badges svg{color:var(--teal)}
+.hero-card{background:#fff;border:1px solid var(--line);box-shadow:0 20px 50px rgba(12,59,42,.10);border-radius:24px;padding:2rem;backdrop-filter:blur(6px)}
+.hero-card h3{color:var(--navy);font-size:1.25rem;margin-bottom:1.2rem}
 .check-list{list-style:none;display:grid;gap:.9rem}
-.check-list li{display:flex;gap:.75rem;align-items:flex-start;color:rgba(255,255,255,.88);font-size:.98rem}
+.check-list li{display:flex;gap:.75rem;align-items:flex-start;color:var(--ink);font-size:.98rem}
 .check-list li::before{content:"";flex:0 0 22px;height:22px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/13px no-repeat;margin-top:2px}
 
 /* Perfis */
@@ -124,7 +124,7 @@ details p{color:var(--muted);margin-top:.8rem}
 details .base{display:block;margin-top:.6rem;font-size:.82rem;color:var(--teal);font-weight:600}
 
 /* CTA */
-.cta{background:linear-gradient(135deg,var(--teal),#0b7f74);color:#fff;text-align:center;padding:88px 0}
+.cta{background:linear-gradient(135deg,var(--teal),#0e6b41);color:#fff;text-align:center;padding:88px 0}
 .cta h2{color:#fff;font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:1rem}
 .cta p{color:rgba(255,255,255,.88);margin-bottom:2rem;font-size:1.1rem}
 .cta .btn{background:#fff;color:var(--teal);font-size:1.05rem}
@@ -151,7 +151,7 @@ footer a:hover{color:#fff}
   .profiles,.service-grid{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
   .foot-grid{grid-template-columns:1fr}
-  .nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:var(--navy);flex-direction:column;padding:1.5rem 4%;gap:1.2rem}
+  .nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;box-shadow:0 10px 20px rgba(12,59,42,.1);flex-direction:column;padding:1.5rem 4%;gap:1.2rem}
   .nav ul.open{display:flex}
   .menu-toggle{display:block}
   .nav .btn{display:none}
@@ -170,7 +170,7 @@ footer a:hover{color:#fff}
   <div class="container nav">
     <a href="#" class="logo">
       <span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      [Nome do Escritório]
+      Zelar Contabilidade
     </a>
     <ul id="menu">
       <li><a href="#perfis">Para quem</a></li>
@@ -318,7 +318,7 @@ footer a:hover{color:#fff}
     </div>
     <div class="quote reveal">
       <p>"Médico não precisa entender de tributação. Precisa de alguém de confiança que entenda por ele."</p>
-      <span>— [Nome do responsável], contador CRC [UF-000000]</span>
+      <span>— Marco Antonio Campos Resende, contador responsável</span>
     </div>
   </div>
 </section>
@@ -367,7 +367,7 @@ footer a:hover{color:#fff}
   <div class="container">
     <h2>Vamos conversar sobre a sua contabilidade?</h2>
     <p>Agende uma conversa gratuita e sem compromisso com um especialista.</p>
-    <a class="btn" href="https://wa.me/55XXXXXXXXXXX?text=Ol%C3%A1!%20Sou%20m%C3%A9dico(a)%20e%20gostaria%20de%20falar%20sobre%20contabilidade." target="_blank" rel="noopener">Falar pelo WhatsApp →</a>
+    <a class="btn" href="https://wa.me/5531997424802?text=Ol%C3%A1!%20Sou%20m%C3%A9dico(a)%20e%20gostaria%20de%20falar%20sobre%20contabilidade." target="_blank" rel="noopener">Falar pelo WhatsApp →</a>
   </div>
 </section>
 
@@ -375,18 +375,16 @@ footer a:hover{color:#fff}
   <div class="container">
     <div class="foot-grid">
       <div>
-        <a href="#" class="logo" style="margin-bottom:1rem">
+        <a href="#" class="logo" style="margin-bottom:1rem;color:#fff">
           <span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-          [Nome do Escritório]
+          Zelar Contabilidade
         </a>
         <p>Contabilidade especializada para médicos, plantonistas e clínicas.</p>
       </div>
       <div>
         <h4>Contato</h4>
         <ul>
-          <li>WhatsApp: (XX) XXXXX-XXXX</li>
-          <li>E-mail: contato@seudominio.com.br</li>
-          <li>[Endereço], [Cidade/UF]</li>
+          <li>WhatsApp: <a href="https://wa.me/5531997424802" target="_blank" rel="noopener">(31) 99742-4802</a></li>
         </ul>
       </div>
       <div>
@@ -399,12 +397,12 @@ footer a:hover{color:#fff}
       </div>
     </div>
     <div class="legal">
-      © <span id="ano"></span> [Razão Social] · CNPJ XX.XXX.XXX/0001-XX · CRC [UF-000000/O] · As informações deste site têm caráter informativo e não substituem consultoria profissional.
+      © <span id="ano"></span> M A C Resende Contabilidade · Zelar Contabilidade · CNPJ 25.091.094/0001-82 · CRC [nº do registro] · As informações deste site têm caráter informativo e não substituem consultoria profissional.
     </div>
   </div>
 </footer>
 
-<a class="wa" href="https://wa.me/55XXXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp">
+<a class="wa" href="https://wa.me/5531997424802" target="_blank" rel="noopener" aria-label="WhatsApp">
   <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4z"/></svg>
 </a>
 
