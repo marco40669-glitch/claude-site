@@ -150,6 +150,27 @@ details .base{display:block;margin-top:.6rem;font-size:.82rem;color:var(--teal);
 .cta p{color:rgba(255,255,255,.88);margin-bottom:2rem;font-size:1.1rem}
 .cta .btn{background:#fff;color:var(--teal);font-size:1.05rem}
 .cta .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center;text-align:left}
+.cta-mail{margin:1.4rem 0 0!important;font-size:1rem!important}
+.cta-mail a{font-weight:600;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.lead-form{background:#fff;color:var(--ink);border-radius:22px;padding:2rem;box-shadow:0 20px 50px rgba(0,0,0,.18)}
+.lead-form h3{font-size:1.35rem;margin-bottom:1.2rem}
+.lead-form .f{margin-bottom:1rem}
+.lead-form .f2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.lead-form label{display:block;font-size:.88rem;font-weight:600;color:var(--navy);margin-bottom:.35rem}
+.lead-form label span{font-weight:400;color:var(--muted)}
+.lead-form input,.lead-form select,.lead-form textarea{width:100%;padding:.8rem .95rem;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:16px;color:var(--ink);background:#fff}
+.lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{outline:2px solid var(--teal);border-color:transparent}
+.lead-form .invalid{border-color:#c0392b;background:#fff6f5}
+.lead-form .consent{display:flex;gap:.6rem;align-items:flex-start;font-weight:400;font-size:.85rem;color:var(--muted);margin:.4rem 0 1.2rem;cursor:pointer}
+.lead-form .consent input{width:18px;height:18px;margin-top:2px;flex:0 0 18px;accent-color:var(--teal)}
+.lead-form .consent a{color:var(--teal);text-decoration:underline}
+.lead-form .btn{width:100%;justify-content:center;background:var(--teal);color:#fff}
+.lead-form .btn[disabled]{opacity:.6;cursor:wait}
+.lf-status{margin:.9rem 0 0!important;font-size:.92rem!important;color:var(--muted)!important;min-height:1.2em}
+.lf-status.ok{color:var(--teal)!important;font-weight:600}
+.lf-status.err{color:#c0392b!important}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 
 /* Footer */
 footer{background:var(--navy);color:rgba(255,255,255,.7);padding:64px 0 28px;font-size:.93rem}
@@ -168,7 +189,8 @@ footer a:hover{color:#fff}
 .reveal.in{opacity:1;transform:none}
 
 @media (max-width:960px){
-  .hero-grid,.why-grid,.sim-box,.others-grid{grid-template-columns:1fr}
+  .hero-grid,.why-grid,.sim-box,.others-grid,.cta-grid{grid-template-columns:1fr}
+  .cta-grid{gap:2.4rem}
   .others-grid{gap:2rem}
   .profiles,.service-grid{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
@@ -181,6 +203,8 @@ footer a:hover{color:#fff}
 @media (max-width:620px){
   section{padding:72px 0}
   .profiles,.service-grid,.steps{grid-template-columns:1fr}
+  .lead-form{padding:1.5rem}
+  .lead-form .f2{grid-template-columns:1fr;gap:0}
   .hero{padding:140px 0 80px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
@@ -403,11 +427,35 @@ footer a:hover{color:#fff}
 </section>
 
 <section class="cta" id="contato">
-  <div class="container">
-    <h2>Vamos conversar sobre a sua contabilidade?</h2>
-    <p>Agende uma conversa gratuita e sem compromisso com um especialista.</p>
-    <a class="btn" href="https://wa.me/5531997424802?text=Ol%C3%A1!%20Gostaria%20de%20falar%20sobre%20contabilidade%20para%20minha%20atividade." target="_blank" rel="noopener">Falar pelo WhatsApp →</a>
-    <p style="margin:1.4rem 0 0;font-size:1rem">ou escreva para <a href="mailto:marcoantonio@zelarcontabilidade.com.br" style="font-weight:600;text-decoration:underline;text-underline-offset:3px">marcoantonio@zelarcontabilidade.com.br</a></p>
+  <div class="container cta-grid">
+    <div class="cta-text">
+      <h2>Vamos conversar sobre a sua contabilidade?</h2>
+      <p>Preencha o formulário e retornamos o contato, ou fale agora mesmo pelo WhatsApp. A primeira conversa é gratuita e sem compromisso.</p>
+      <a class="btn" href="https://wa.me/5531997424802?text=Ol%C3%A1!%20Gostaria%20de%20falar%20sobre%20contabilidade%20para%20minha%20atividade." target="_blank" rel="noopener">Falar pelo WhatsApp →</a>
+      <p class="cta-mail">ou escreva para <a href="mailto:marcoantonio@zelarcontabilidade.com.br">marcoantonio@zelarcontabilidade.com.br</a></p>
+    </div>
+    <form class="lead-form" id="leadForm" novalidate>
+      <h3>Solicite um contato</h3>
+      <div class="f"><label for="lf-nome">Nome completo</label><input id="lf-nome" name="nome" autocomplete="name" required maxlength="120"></div>
+      <div class="f2">
+        <div class="f"><label for="lf-email">E-mail</label><input id="lf-email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
+        <div class="f"><label for="lf-tel">WhatsApp com DDD</label><input id="lf-tel" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(31) 99999-9999" required maxlength="20"></div>
+      </div>
+      <div class="f"><label for="lf-perfil">Você é</label>
+        <select id="lf-perfil" name="perfil" required>
+          <option value="medico_pj">Médico(a) – PJ / plantonista</option>
+          <option value="medico_pf">Médico(a) – pessoa física</option>
+          <option value="clinica">Clínica ou consultório</option>
+          <option value="saude">Outro profissional da saúde</option>
+          <option value="outra">Outra área de serviços</option>
+        </select>
+      </div>
+      <div class="f"><label for="lf-msg">Como podemos ajudar? <span>(opcional)</span></label><textarea id="lf-msg" name="mensagem" rows="3" maxlength="1500"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="lf-emp">Não preencha</label><input id="lf-emp" name="empresa_site" tabindex="-1" autocomplete="off"></div>
+      <label class="consent"><input type="checkbox" id="lf-ok" required> <span>Li e concordo com o <a href="privacidade.html" target="_blank" rel="noopener">aviso de privacidade</a> e autorizo o uso dos meus dados para retorno do contato.</span></label>
+      <button class="btn btn-primary" type="submit" id="lf-btn">Enviar</button>
+      <p class="lf-status" id="lf-status" role="status" aria-live="polite"></p>
+    </form>
   </div>
 </section>
 
@@ -477,6 +525,44 @@ function calc(){
   }
 }
 [rbt,folha].forEach(el => el.addEventListener('input', () => { fmt(el); calc(); }));
+// Formulário de contato → CRM Omie (via Cloudflare Worker)
+// Enquanto LEAD_ENDPOINT estiver vazio, o formulário abre o WhatsApp com os dados preenchidos.
+const LEAD_ENDPOINT = '';
+const WHATS = '5531997424802';
+{
+  const f = document.getElementById('leadForm'), st = document.getElementById('lf-status'), btn = document.getElementById('lf-btn');
+  const t0 = Date.now();
+  const tel = document.getElementById('lf-tel');
+  tel.addEventListener('input', () => {
+    const d = tel.value.replace(/\D/g,'').slice(0,11);
+    tel.value = d.length > 6 ? `(${d.slice(0,2)}) ${d.slice(2, d.length-4)}-${d.slice(-4)}` : d.length > 2 ? `(${d.slice(0,2)}) ${d.slice(2)}` : d;
+  });
+  const say = (m, c) => { st.textContent = m; st.className = 'lf-status ' + (c || ''); };
+  f.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const dados = { nome: v('lf-nome'), email: v('lf-email'), whatsapp: v('lf-tel'), perfil: v('lf-perfil'), mensagem: v('lf-msg'),
+      consentimento: document.getElementById('lf-ok').checked, empresa_site: v('lf-emp'), t: Date.now() - t0 };
+    const erros = [];
+    const marca = (id, ruim) => { document.getElementById(id).classList.toggle('invalid', ruim); if (ruim) erros.push(id); };
+    marca('lf-nome', dados.nome.length < 2);
+    marca('lf-email', !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(dados.email));
+    marca('lf-tel', !/^\d{10,11}$/.test(dados.whatsapp.replace(/\D/g,'')));
+    if (erros.length) { say('Confira os campos destacados.', 'err'); document.getElementById(erros[0]).focus(); return; }
+    if (!dados.consentimento) { say('Para enviar, marque a concordância com o aviso de privacidade.', 'err'); return; }
+    const perfilTxt = document.getElementById('lf-perfil').selectedOptions[0].textContent;
+    const whatsUrl = `https://wa.me/${WHATS}?text=` + encodeURIComponent(`Olá! Sou ${dados.nome} (${perfilTxt}). E-mail: ${dados.email}. WhatsApp: ${dados.whatsapp}.` + (dados.mensagem ? ` ${dados.mensagem}` : ''));
+    if (!LEAD_ENDPOINT) { location.href = whatsUrl; return; }
+    btn.disabled = true; say('Enviando…');
+    try {
+      const r = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(dados) });
+      const res = await r.json().catch(() => ({}));
+      if (r.ok && res.ok) { f.reset(); say('Recebemos seu contato! Retornaremos em breve.', 'ok'); }
+      else say(res.erro || 'Não foi possível enviar agora. Tente pelo WhatsApp.', 'err');
+    } catch { say('Falha de conexão. Tente novamente ou fale pelo WhatsApp.', 'err'); }
+    btn.disabled = false;
+  });
+}
 </script>
 </body>
 </html>
